@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    background-color: #081b31;
+    color: #fff;
+    height: 5rem;
+    line-height: 5 rem;
+    /*5times the font-size of HTML element*/
+}
+
+.choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    /*this property is used on the container's element*/
+    align-items: center;
+    justify-content: center;
+}
+
+.choice:hover {
+    /* opacity:0.5;opacity */
+    cursor: pointer;
+    background-color: #081b31;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    /*Fill the entire box/container/div,even if you have to crop some parts*/
+    border-radius: 50%;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    /*16*3 = 48px*/
+    margin-top: 5rem;
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*vertically align we use align-items*/
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+}
+
+#user-score,
+#comp-score {
+    font-size: 4rem;
+}
+
+.msg-container {
+    margin-top: 5rem;
+}
+
+#msg {
+    margin-top: 5rem;
+    background-color: #081b31;
+    ;
+    color: #fff;
+    font-size: 2rem;
+    display: inline;
+    /*sits on the same line with other elements.Can't set width or height , only takes up as much space as it content example span,a,div*/
+    /*inline-block:also sits on the same line like inline . Can set width, height, margin,padding like a mix of inline + block*/
+    padding:1rem;
+    border-radius:1rem;
+}
+
+
+.comp-choice {
+  background-color: #ffc107; /* A nice yellow highlight */
+  box-shadow: 0 0 10px #ffc107;
+  border-radius: 8px;
+}
+.comp-choice:hover {
+  background-color: #ffc107; /* A nice yellow highlight */
+  box-shadow: 0 0 10px #ffc107;
+  border-radius: 8px;
+}
+.user-choice {
+  background-color: #00e676; /* A fresh green highlight */
+  box-shadow: 0 0 10px #00e676;
+  border-radius: 10px;
+}

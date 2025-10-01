@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #de962b;
+    text-align: center;
+}
+h1{
+    margin-top :50px;
+}
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    /*394px*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+    /*9px;*/
+
+    /*vmin = 1% of smaller side of the viewport(either widht or height*/
+    /*suppose vh =  1000px and vw=800px then 60vmin will be 60%of800 that is 480px*/
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    /*that is 16px*/
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
+    font-size: 8vmin;
+    color: #b0413e;
+    background-color: #ffffc7;
+    /*that is 52px*/
+
+    /*1 times the font-size of the <html>element*/
+    /*18% of the smaller side of the viewport (either the height or width) in this case my default vw is 1366px and vh is 657px so it will going to be 18% of the vh that is 18/100 * 657 =118px*/
+}
+
+#reset-btn {
+    padding: 1rem;
+    /*16px of padding on all side*/
+    font-size: 1.25rem;
+    /*1.25 rem times of its original font that 16*1.25px  = 20px*/
+    background-color: #191913;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+}
+
+#new-btn {
+    padding: 1rem;
+    /*16px of padding on all side*/
+    font-size: 1.25rem;
+    /*1.25 rem times of its original font that 16*1.25px  = 20px*/
+    background-color: #191913;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+}
+#msg{
+    color:#ffffc7;
+    font-size:5vmin;
+}
+.msg-container{
+    height:100vmin;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:4rem;
+}
+.hide{
+    display:none;
+}
